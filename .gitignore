@@ -1,0 +1,30 @@
+# 构建产物
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# 日志
+*.log
+
+# 临时/调试文件
+app_error.log
+diagnostic_test.py
+qt5_plugins_hook.py
+generate_sound.py
+done_sound.wav
+
+# 数据文件（用户本地数据）
+todo_data.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
